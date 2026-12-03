@@ -1,0 +1,13 @@
+{
+  "app": "digitalcurrensy.com",
+  "kind": "public",
+  "method": "none",
+  "pkce": "S256",
+  "has_secret": false,
+  "id_status": "unset",
+  "redirect_status": "unset",
+  "registered": false,
+  "flag": "DCI_AUTH_ENABLED",
+  "flag_default": "off",
+  "network": false
+}
