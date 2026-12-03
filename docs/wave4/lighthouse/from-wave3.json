@@ -1,0 +1,21 @@
+{
+  "source": "docs/wave3/lighthouse, not a new run",
+  "a11y_failing_audit_ids": [
+    "aria-hidden-focus",
+    "color-contrast",
+    "heading-order",
+    "landmark-one-main"
+  ],
+  "mobile_scores": {
+    "performance": 85,
+    "accessibility": 90,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "desktop_scores": {
+    "performance": 98,
+    "accessibility": 88,
+    "best-practices": 100,
+    "seo": 100
+  }
+}
