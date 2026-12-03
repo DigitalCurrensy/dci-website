@@ -1,0 +1,8 @@
+{
+  "name": "digitalcurrensy.com",
+  "price": null,
+  "price_reason": "FOUNDER_FILL",
+  "receipt_hook": "dci.receipt.app_sale.v1",
+  "submit_sent": false,
+  "network": false
+}
