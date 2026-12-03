@@ -57,6 +57,22 @@
         "resourceType": "third-party",
         "budget": 195
       }
-    ]
+    ],
+    "measuredCategoryScores": {
+      "label": "baseline, not a founder target",
+      "source": "docs/wave3/lighthouse category scores, copied, not rounded",
+      "mobile": {
+        "performance": 85,
+        "accessibility": 90,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "desktop": {
+        "performance": 98,
+        "accessibility": 88,
+        "best-practices": 100,
+        "seo": 100
+      }
+    }
   }
 ]
