@@ -1,0 +1,12 @@
+{
+  "app": "digitalcurrensy.com",
+  "path": "/v1/payment_intents",
+  "flag": "DCI_PAY_ENABLED",
+  "flag_default": "off",
+  "rail": "rail_off",
+  "fee_order": "FOUNDER_FILL",
+  "store_bps": 200,
+  "pay_bps": 150,
+  "network": false,
+  "sent": false
+}
