@@ -1,0 +1,9 @@
+{
+  "app": "digitalcurrensy.com",
+  "repo": "DigitalCurrensy/dci-website",
+  "read": "unread",
+  "collector": "fail_closed",
+  "secrets": false,
+  "network": false,
+  "base_main_sha": "58efd5ee0c5a723cabb49fefeb611236a7643952"
+}
