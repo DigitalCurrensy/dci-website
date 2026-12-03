@@ -1,5 +1,7 @@
 .DS_Store
 **/.DS_Store
 *.zip
+public/
+studio-dist/
 dci-v2-kimi-audit-package/
 dci-v2-kimi-audit-package 2/
